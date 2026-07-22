@@ -1,4 +1,4 @@
-const Beneficio = require("../models/Beneficio")
+const Beneficio = require("../models/Beneficios")
 
 exports.cadastrar = async(req,res)=> {
     

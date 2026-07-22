@@ -4,8 +4,8 @@ const routes = require("./routes/beneficioRoutes")
 
 const app = express()
 
-app.use(cores())
-app.usa(express.json())
+app.use(cors())
+app.use(express.json())
 app.use(routes)
 
 module.exports = app
